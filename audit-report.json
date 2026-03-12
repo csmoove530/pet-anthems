@@ -1,0 +1,31 @@
+{
+  "project": "/Users/cuylersheffield/pet-anthems",
+  "files_scanned": 8,
+  "risk_score": 0,
+  "risk_level": "SAFE",
+  "total_findings": 0,
+  "findings_by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "info": 0
+  },
+  "findings": {
+    "critical": [],
+    "high": [],
+    "medium": [],
+    "low": [],
+    "info": []
+  },
+  "scanned_files": [
+    "requirements.txt",
+    "Dockerfile",
+    "README.md",
+    "bot.py",
+    ".gitignore",
+    "suno_client.py",
+    "docker-compose.yml",
+    ".env.example"
+  ]
+}
